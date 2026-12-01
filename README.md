@@ -1,7 +1,7 @@
 <div align="center">
 
-# 🔭 Atlas de Cónicas Rotadas
+#  orbit · **Atlas de Cónicas Rotadas** · ✦
 
-> *Del plano rotado al espacio y la simulación: exploración geométrica de la elipse.*
+**Clasificación, diagonalización y visualización de la elipse**
 
 </div>

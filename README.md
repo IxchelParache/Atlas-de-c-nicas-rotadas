@@ -10,9 +10,3 @@
 
 </div>
 
-## Resumen matemático
-
-Ecuación de la elipse:
-
-$13x^2 + 10xy + 13y^2 - 72 = 0$
-

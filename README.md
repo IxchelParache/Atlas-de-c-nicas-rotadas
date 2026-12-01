@@ -16,6 +16,3 @@ Ecuación de la elipse:
 
 $$13x^2 + 10xy + 13y^2 - 72 = 0$$
 
-## Visualización
-
-![Gráfica de la elipse](./Visualización_Elipse_files/unnamed-chunk-1-1.png)

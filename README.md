@@ -1,5 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e1b4b,100:4c1d95&height=210&section=header&text=✦%20Atlas%20de%20C%C3%B3nicas%20Rotadas%20✦&fontSize=34&fontColor=e0e7ff&animation=fadeIn&fontAlignY=40&desc=13x²%20+%2010xy%20+%2013y²%20−%2072%20=%200&descAlignY=63&descSize=17&descColor=93c5fd" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:111827,50:1d4ed8,100:06b6d4&height=180&section=header&text=Atlas%20de%20C%C3%B3nicas%20Rotadas&fontSize=36&fontColor=ffffff&animation=scaleIn&fontAlignY=45" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Geometr%C3%ADa+Anal%C3%ADtica+%26+Rotaci%C3%B3n+de+Ejes;Visualizaci%C3%B3n+de+la+Elipse+en+2D+y+3D;Simulaci%C3%B3n+Computacional" alt="Typing SVG" />
 
 </div>

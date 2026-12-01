@@ -16,4 +16,4 @@ Ecuación de la elipse:
 
 ## Ver en línea
 
-[Abrir visualización interactiva](https://ixchelparache.github.io/Atlas-de-c-nicas-rotadas/Visualización_Elipse.html)
+[Abrir visualización interactiva](https://ixchelparache.github.io/Atlas-de-c-nicas-rotadas/)

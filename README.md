@@ -1,10 +1,5 @@
 <div align="center">
 
-# 📐 Atlas de Cónicas Rotadas
-**Estudio analítico y simulación de secciones cónicas en 2D y 3D**
-
-![Quarto](https://img.shields.io/badge/Quarto-75AADB?style=for-the-badge&logo=quarto&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Atlas+de+C%C3%B3nicas+Rotadas;An%C3%A1lisis+y+Visualizaci%C3%B3n+de+la+Elipse;Geometr%C3%ADa+Anal%C3%ADtica+%26+C%C3%B3mputo+Cient%C3%ADfico" alt="Typing SVG" />
 
 </div>

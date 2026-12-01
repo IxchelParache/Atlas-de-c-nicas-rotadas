@@ -1,4 +1,8 @@
 <div align="center">
-  <h1 style="letter-spacing: 1px;">✦ Atlas de Cónicas Rotadas ✦</h1>
-  <p><sub>Análisis geométrico, rotación de ejes y visualización de la elipse</sub></p>
+
+# ✦ Atlas de Cónicas Rotadas ✦
+*Estudio y visualización interactiva de la elipse*
+
+[Ecuación y Rotación](#) · [Visualización 2D / 3D](#) · [Simulación](#)
+
 </div>

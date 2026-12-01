@@ -9,3 +9,9 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
+
+## Resumen matemático
+
+Ecuación de la elipse:
+
+$$13x^2 + 10xy + 13y^2 - 72 = 0$$

@@ -12,5 +12,5 @@ $$13x^2 + 10xy + 13y^2 - 72 = 0$$
 
 ## Ver en línea
 
-[Abrir visualización interactiva](Visualización_Elipse.html)
+[Abrir visualización interactiva](./Visualizacion_Elipse.html)
 

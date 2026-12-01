@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://latex.codecogs.com/svg.image?13x%5E2%20+%2010xy%20+%2013y%5E2%20-%2072%20=%200" alt="13x^2 + 10xy + 13y^2 - 72 = 0" />
-</div>
-
 # Atlas-de-c-nicas-rotadas
 
 ![Atlas de Cónicas Rotadas](banner.svg)

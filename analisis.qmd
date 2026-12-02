@@ -152,7 +152,7 @@ print("Eje focal en (x, y): x - y =", eje_focal_xy)
 ```
 
 | Elemento | En coordenadas $(u, v)$ | En coordenadas $(x, y)$ |
-|:---|:---|:---|
+|:-----------------------|:-----------------------|:-----------------------|
 | Centro | $(0, 0)$ | $(0, 0)$ |
 | Vértices | $(0, -3)$ y $(0, 3)$ | $\left(-\frac{3\sqrt{2}}{2}, -\frac{3\sqrt{2}}{2}\right)$ y $\left(\frac{3\sqrt{2}}{2}, \frac{3\sqrt{2}}{2}\right)$ |
 | Covértices | $(-2, 0)$ y $(2, 0)$ | $\left(-\sqrt{2}, \sqrt{2}\right)$ y $\left(\sqrt{2}, -\sqrt{2}\right)$ |
@@ -169,4 +169,17 @@ puntos_a_probar_xy = vertices_xy + covertices_xy
 for px, py in puntos_a_probar_xy:
     val_orig = sp.simplify(ec_original.subs({x: px, y: py}))
     print(f"Punto ({px}, {py}) -> evaluación en ec_original: {val_orig}")
+```
+
+## Visualizacion de funciones.py
+
+```{python}
+#| echo: false
+#| output: asis
+from pathlib import Path
+
+codigo = Path("funciones.py").read_text(encoding="utf-8")
+print("```python")
+print(codigo.rstrip())
+print("```")
 ```
